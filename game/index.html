@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideglass Maze — The Drowned Observatory</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; min-height: 100%;
+    background: #07141d;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  canvas {
+    width: min(100vw, calc(100vh * 1.6));
+    height: auto;
+    display: block;
+    cursor: crosshair;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.6);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Tideglass Maze game board"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
